@@ -30,7 +30,6 @@ class FirebaseMessagingService {
     }
   }
 
-
   Future<void> _handlePushNotificationsToken() async {
 
     final token = await FirebaseMessaging.instance.getToken();
@@ -38,7 +37,7 @@ class FirebaseMessagingService {
 
     FirebaseMessaging.instance.onTokenRefresh.listen((fcmToken) {
       print('FCM token refreshed: $fcmToken');
-      // TODO: optionally send token to your server for targeting this device
+
     }).onError((error) {
       print('Error refreshing FCM token: $error');
     });
@@ -67,7 +66,7 @@ class FirebaseMessagingService {
 
   void _onMessageOpenedApp(RemoteMessage message) {
     print('Notification caused the app to open: ${message.data.toString()}');
-    // TODO: Add navigation or specific handling based on message data
+
   }
 }
 
