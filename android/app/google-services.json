@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "95408294502",
+    "project_id": "push-notification-sample-c040f",
+    "storage_bucket": "push-notification-sample-c040f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:95408294502:android:ea61aa8683e8c70191fba7",
+        "android_client_info": {
+          "package_name": "io.flutter.plugins.push_notifications"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKyGkzntNQoDvaq4EFMktCSUoT1Apjpu4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:95408294502:android:c86f64aa88dc28c591fba7",
+        "android_client_info": {
+          "package_name": "com.yourcompany.pushnotificationssample"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKyGkzntNQoDvaq4EFMktCSUoT1Apjpu4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:95408294502:android:fa65658daac661cf91fba7",
+        "android_client_info": {
+          "package_name": "io.flutter.plugins.push_notifications"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKyGkzntNQoDvaq4EFMktCSUoT1Apjpu4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
